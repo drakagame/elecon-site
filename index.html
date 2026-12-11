@@ -1091,7 +1091,7 @@ function list(){
     const b = BANDS[p.band];
     const id = "d" + P.indexOf(p);
     const open = state.open === id;
-    const power = p.w ? `<span class="pbar" aria-hidden="true"><i style="width:${pw(p.w))}%"></i></span><span class="pval">${p.w} Вт</span>` : `<span class="pval" style="color:var(--ink2);font-weight:400">—</span>`;
+    const power = p.w ? `<span class="pbar" aria-hidden="true"><i style="width:${pw(p.w)}%"></i></span><span class="pval">${p.w} Вт</span>` : `<span class="pval" style="color:var(--ink2);font-weight:400">—</span>`;
     return `<div class="row" data-open="${open}" style="--c:var(${b.color})">
       <button class="row-btn" aria-expanded="${open}" aria-controls="${id}" data-id="${id}">
         <span class="m-name">${esc(p.m)} <span class="tag">${b.name}</span></span>
